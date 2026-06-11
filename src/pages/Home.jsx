@@ -18,11 +18,11 @@ export default function Home() {
             {/* Left image framing */}
             <div className="lg:col-span-5 relative flex justify-center">
               <div className="absolute inset-0 bg-gradient-to-tr from-amber-500 to-yellow-300 rounded-3xl blur-[15px] opacity-15"></div>
-              <div className="relative rounded-3xl overflow-hidden border border-amber-500/10 shadow-2xl max-w-[320px] bg-[#151C2C]">
-                <img 
-                  src={founderImg} 
-                  alt="Er. Ashish Kumar Sahoo" 
-                  className="w-full h-auto object-cover object-top filter grayscale hover:grayscale-0 transition-all duration-500"
+              <div className="relative rounded-3xl overflow-hidden border border-amber-500/10 shadow-2xl max-w-[320px] bg-[#151C2C] cursor-pointer">
+                <img
+                  src={founderImg}
+                  alt="Er. Ashish Kumar Sahoo"
+                  className="w-full h-auto object-cover object-top group-hover:grayscale-0 transition-all duration-700 hover:scale-105"
                 />
               </div>
             </div>
@@ -39,7 +39,7 @@ export default function Home() {
                 Operating Eleveon Developers since 2021 as an independent consulting firm, he collaborates with reputed developers to provide buyers with transparent, legal, and verified property investments.
               </p>
               <div className="pt-2">
-                <Link 
+                <Link
                   to="/about"
                   className="inline-flex items-center gap-2 text-sm font-semibold text-amber-400 hover:text-amber-300 transition-colors group"
                 >
@@ -62,7 +62,7 @@ export default function Home() {
                 What We Do
               </h2>
             </div>
-            <Link 
+            <Link
               to="/services"
               className="mt-4 md:mt-0 inline-flex items-center gap-2 text-sm font-semibold text-amber-400 hover:text-amber-300 transition-colors group"
             >
@@ -111,7 +111,7 @@ export default function Home() {
                 Featured Projects
               </h2>
             </div>
-            <Link 
+            <Link
               to="/projects"
               className="mt-4 md:mt-0 inline-flex items-center gap-2 text-sm font-semibold text-amber-400 hover:text-amber-300 transition-colors group"
             >
@@ -140,11 +140,11 @@ export default function Home() {
               }
             ].map((proj, idx) => (
               <div key={idx} className="rounded-3xl border border-white/5 bg-[#151C2C]/50 overflow-hidden flex flex-col sm:flex-row group hover:border-amber-500/10 transition-all duration-300">
-                <div className="sm:w-2/5 relative h-48 sm:h-auto min-h-[160px] bg-slate-900">
-                  <img 
-                    src={proj.image} 
-                    alt={proj.name} 
-                    className="w-full h-full object-cover opacity-70 group-hover:scale-102 transition-transform duration-300"
+                <div className="sm:w-2/5 relative h-48 sm:h-auto min-h-[160px] bg-slate-900 cursor-pointer">
+                  <img
+                    src={proj.image}
+                    alt={proj.name}
+                    className="w-full h-full object-cover  group-hover:grayscale-0 transition-all duration-700 hover:scale-105"
                   />
                   <span className="absolute top-3 left-3 px-2 py-1 bg-slate-950 text-amber-400 text-[10px] font-semibold tracking-wider uppercase rounded">
                     {proj.type}

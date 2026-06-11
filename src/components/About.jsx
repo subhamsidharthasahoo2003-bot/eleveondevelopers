@@ -125,13 +125,13 @@ export default function About() {
                   <img 
                     src={realFounderImg} 
                     alt="Eleveon Developers Client Consultation" 
-                    className="w-full h-[280px] object-cover object-center filter grayscale group-hover:grayscale-0 transition-all duration-700 hover:scale-105"
+                    className="w-full h-[280px] object-cover object-center group-hover:grayscale-0 transition-all duration-700 hover:scale-105"
                   />
                 ) : (
                   <img 
                     src={founderImg} 
                     alt="Er. Ashish Kumar Sahoo Portrait" 
-                    className="w-full h-auto object-cover object-top filter grayscale group-hover:grayscale-0 transition-all duration-700 hover:scale-105"
+                    className="w-full h-auto object-cover object-top filter group-hover:grayscale-0 transition-all duration-700 hover:scale-105"
                   />
                 )}
                 <div className="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black via-black/70 to-transparent text-center">

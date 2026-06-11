@@ -120,10 +120,10 @@ export default function Contact() {
                   <div>
                     <h4 className="text-white font-serif font-bold text-lg mb-1">Direct Advisor Contact</h4>
                     <a 
-                      href="tel:8658870124" 
+                      href="tel:8984014001" 
                       className="text-amber-400 hover:text-amber-300 font-semibold text-lg flex items-center gap-1.5 transition-colors"
                     >
-                      +91-8658870124
+                      +91-8984014001
                       <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
                     </a>
                     <p className="text-xs text-gray-500 mt-1 font-light">Available for Calls & WhatsApp meetings (9 AM - 8 PM)</p>
@@ -156,7 +156,7 @@ export default function Contact() {
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                className="grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-500"
+                className=" opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-500"
               ></iframe>
             </div>
 
